@@ -2,7 +2,6 @@
 *.apk
 *.aab
 *.ap_
-*.aab
 
 # Files for the ART/Dalvik VM
 *.dex
@@ -66,3 +65,23 @@ replay_pid*
 
 # Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects
 .kotlin/
+.gradle/8.13/executionHistory/executionHistory.bin
+.gradle/8.13/executionHistory/executionHistory.lock
+.gradle/8.13/fileHashes/fileHashes.bin
+.gradle/8.13/fileHashes/fileHashes.lock
+.gradle/8.13/fileHashes/resourceHashesCache.bin
+.gradle/buildOutputCleanup/buildOutputCleanup.lock
+.gradle/file-system.probe
+.idea/misc.xml
+.idea/modules.xml
+.idea/workspace.xml
+.gradle/8.13/executionHistory/executionHistory.bin
+.gradle/8.13/executionHistory/executionHistory.lock
+.gradle/8.13/fileHashes/fileHashes.bin
+.gradle/8.13/fileHashes/fileHashes.lock
+.gradle/8.13/fileHashes/resourceHashesCache.bin
+.gradle/buildOutputCleanup/buildOutputCleanup.lock
+.gradle/file-system.probe
+.idea/misc.xml
+.idea/modules.xml
+.idea/workspace.xml
